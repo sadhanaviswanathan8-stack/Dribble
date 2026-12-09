@@ -1,39 +1,41 @@
-# Dribbble Clone
+﻿# Dribble
+Case Study: Dribble Clone
+Date:
+AIM:
+To create a simplified clone of Dribbble (https://dribbble.com/) landing page.
 
-A beginner-friendly Django project for a responsive Dribbble-inspired landing page.
+DESIGN STEPS:
+Step 1:
+Clone the repository from GitHub.
 
-## Run in VS Code
+Step 2:
+Create Django Admin project.
 
-1. Open this folder in VS Code.
-2. Open Terminal > New Terminal.
-3. Create and activate a virtual environment:
+Step 3:
+Create a New App under the Django Admin project.
 
-   Windows:
-   ```
-   python -m venv venv
-   venv\Scripts\activate
-   ```
+Step 4:
+Design a navigation bar with links: Inspiration, Find Work, Learn Design, Go Pro, Sign In, Sign Up.
 
-   macOS/Linux:
-   ```
-   python3 -m venv venv
-   source venv/bin/activate
-   ```
+Step 5:
+Add a catchy headline with a search bar.
 
-4. Install Django:
-   ```
-   pip install -r requirements.txt
-   ```
-5. Apply migrations:
-   ```
-   python manage.py migrate
-   ```
-6. Start the server:
-   ```
-   python manage.py runserver
-   ```
-7. Open http://127.0.0.1:8000/
+Step 6:
+Use <div> containers for each dribbble shot thumbnail.
 
-Replace `YOUR REGISTER NUMBER` in `templates/gallery/home.html` before submitting.
+Step 7:
+Include designer name and likes count below each image.
 
-Note: The sign-in/sign-up links are visual placeholders. The gallery is populated with sample data in `gallery/views.py`. Images load from Unsplash and need an internet connection.
+Step 8:
+Include text like ΓÇ£Find your next design inspirationΓÇ¥ with a button (ΓÇ£Join DribbbleΓÇ¥ or ΓÇ£ExploreΓÇ¥).
+
+Step 9:
+Create a footer with your name and register number.
+
+Step 10:
+Publish the website in the LocalHost.
+
+PROGRAM :
+OUTPUT:
+RESULT:
+The project for responsive web design in creating a clone of dribble.com is completed successfully.
