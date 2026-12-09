@@ -1,0 +1,79 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover creative designs and inspiration.">
+    <title>Dribbble Clone | Design Inspiration</title>
+    <link rel="stylesheet" href="{% static 'gallery/style.css' %}">
+</head>
+<body>
+<header class="navbar">
+    <a class="logo" href="#home">dribbble<span>.</span></a>
+    <nav aria-label="Main navigation">
+        <a href="#designs">Explore</a>
+        <a href="#designs">Find Work</a>
+        <a href="#about">Learn Design</a>
+        <a href="#about">About</a>
+    </nav>
+    <div class="nav-buttons">
+        <a class="signin" href="#signin">Sign in</a>
+        <a class="signup" href="#signup">Sign up</a>
+    </div>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <span class="tagline">Discover the world's top designers</span>
+        <h1>Discover the World's<br>Best <span>Design Inspiration</span></h1>
+        <p>Explore creative designs, discover talented designers<br class="desktop-break">
+            and find inspiration for your next project.</p>
+        <form class="search-box" id="searchForm" role="search">
+            <input type="search" id="searchInput" placeholder="Search creative designs..." aria-label="Search designs">
+            <button type="submit">Search</button>
+        </form>
+    </section>
+
+    <section class="gallery-section" id="designs">
+        <div class="section-heading">
+            <h2>Explore Popular Designs</h2>
+            <p class="subtitle">Get inspired by amazing creative work.</p>
+        </div>
+        <div class="design-grid" id="designGrid">
+            {% for design in designs %}
+            <article class="design-card">
+                <img src="{{ design.image }}" alt="{{ design.title }}" loading="lazy">
+                <div class="card-info">
+                    <div>
+                        <h3>{{ design.title }}</h3>
+                        <p>{{ design.designer }}</p>
+                    </div>
+                    <button class="like-btn" type="button" aria-label="Like {{ design.title }}" aria-pressed="false">
+                        ♥ <span>{{ design.likes }}</span>
+                    </button>
+                </div>
+            </article>
+            {% empty %}
+            <p>No designs are available yet.</p>
+            {% endfor %}
+        </div>
+        <p class="no-results" id="noResults" hidden>No designs match your search.</p>
+    </section>
+
+    <section class="join-section" id="signup">
+        <h2>Find your next design inspiration</h2>
+        <p>Join our creative community and explore amazing designs.</p>
+        <a href="#home" class="join-btn">Join Dribbble</a>
+    </section>
+</main>
+
+<footer id="about">
+    <a class="footer-logo" href="#home">dribbble<span>.</span></a>
+    <p>Created by: Sadhana V.</p>
+    <p>Register Number: YOUR REGISTER NUMBER</p>
+    <p class="copyright">© 2026 Dribbble Clone. All Rights Reserved.</p>
+</footer>
+<script src="{% static 'gallery/script.js' %}"></script>
+</body>
+</html>
